@@ -1,6 +1,3 @@
-# Info Terbaru
-Website DJPK akan otomatis berubah menjadi mode maintenance jika kita melakukan requests terlalu banyak dalam rentang waktu yang singkat. Solusinya, ambil data dari web Jaga.id yagn tidak membatasi requests. Selain itu, response sudah dalam bentuk json. Silakan gunakan [jaga-apbd-scraper](https://github.com/BetaUliansyah/jaga-apbd-scraper) atau jaga-tkdd-scraper (under development).
-
 # Usage
 1. Jalankan `python 1-get_kode_provinsi.py` untuk membentuk `kode_provinsi.csv`.
 2. Jalankan `python 2-get_kode_pemda.py` untuk membentuk `daftar-pemda-{tahun}.csv` bagi tahun 2017–2026. Daftar 2024 juga disalin ke `kode_pemda.csv` untuk kompatibilitas dengan scraper lama. File tahunan yang sudah ada akan dilewati.
@@ -33,3 +30,6 @@ Perbandingan memakai kode provinsi, kode pemda, dan nama dari setiap `daftar-pem
 | 2026 | 584 | 0 | Ya |
 
 Jumlah entri adalah jumlah baris pada daftar, termasuk entri provinsi dan agregat `Semua pemda` jika tersedia; jadi angka ini menunjukkan jumlah target fetch, bukan hanya kabupaten/kota.
+
+# Mengatasi Error Discconnected
+Website DJPK akan otomatis berubah menjadi mode maintenance jika kita melakukan requests terlalu banyak dalam rentang waktu yang singkat. Solusinya, ambil data dari web Jaga.id yagn tidak membatasi requests. Selain itu, response sudah dalam bentuk json. Silakan gunakan [jaga-apbd-scraper](https://github.com/BetaUliansyah/jaga-apbd-scraper) atau jaga-tkdd-scraper (under development).
